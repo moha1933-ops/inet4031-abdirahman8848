@@ -1,0 +1,38 @@
+=== DATE ===
+Sun Dec 13 10:58:10 PM UTC 2026
+
+=== NODE ===
+NAME            STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
+abdirahman848   Ready    control-plane   72d   v1.36.5+k3s1   10.0.2.15     <none>        Ubuntu 26.04.1 LTS   7.0.0-38-generic (arm64)   containerd://2.3.4-k3s1.36
+
+=== PODS ===
+NAMESPACE     NAME                                             READY   STATUS      RESTARTS         AGE
+default       db-68dc786d-rmf8m                                1/1     Running     2 (6m33s ago)    27d
+default       db-exporter-5bd684db7b-wkngf                     1/1     Running     3 (6m33s ago)    34d
+default       web-7b876d4578-sz8js                             1/1     Running     4 (6m13s ago)    27d
+kube-system   coredns-7cfb7bc9c7-jb56j                         1/1     Running     8 (6m33s ago)    72d
+kube-system   helm-install-traefik-42jtx                       0/1     Completed   2 (72d ago)      72d
+kube-system   helm-install-traefik-crd-rllzp                   0/1     Completed   0                72d
+kube-system   local-path-provisioner-77b9867795-dfc72          1/1     Running     8 (6m33s ago)    72d
+kube-system   metrics-server-6dc596dfb8-njltc                  1/1     Running     8 (6m33s ago)    72d
+kube-system   svclb-traefik-44d3e058-kdhjm                     2/2     Running     16 (6m33s ago)   72d
+kube-system   traefik-7c8544f77-njgtq                          1/1     Running     8 (6m33s ago)    72d
+monitoring    prometheus-kube-state-metrics-86f6b846bf-c6mzp   1/1     Running     6 (6m33s ago)    63d
+monitoring    prometheus-prometheus-node-exporter-ttg7b        1/1     Running     6 (6m33s ago)    63d
+monitoring    prometheus-server-6944b769c9-4j584               2/2     Running     10 (6m33s ago)   51d
+
+=== NETWORK POLICIES ===
+NAMESPACE   NAME         POD-SELECTOR   AGE
+default     db-clients   app=db         34d
+
+=== DEPLOYMENTS ===
+NAMESPACE     NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+default       db                              1/1     1            1           64d
+default       db-exporter                     1/1     1            1           34d
+default       web                             1/1     1            1           64d
+kube-system   coredns                         1/1     1            1           72d
+kube-system   local-path-provisioner          1/1     1            1           72d
+kube-system   metrics-server                  1/1     1            1           72d
+kube-system   traefik                         1/1     1            1           72d
+monitoring    prometheus-kube-state-metrics   1/1     1            1           63d
+monitoring    prometheus-server               1/1     1            1           63d

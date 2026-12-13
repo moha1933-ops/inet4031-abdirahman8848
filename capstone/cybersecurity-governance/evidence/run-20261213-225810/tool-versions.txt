@@ -1,0 +1,19 @@
+Trivy:
+Version: 0.76.1
+Vulnerability DB:
+  Version: 2
+  UpdatedAt: 2026-11-22 19:00:46.978228443 +0000 UTC
+  NextUpdate: 2026-11-23 19:00:46.978228049 +0000 UTC
+  DownloadedAt: 2026-11-23 00:23:42.188747651 +0000 UTC
+Check Bundle:
+  Digest: sha256:b591e9190cff4aa4e385b1a25bccfd9ecf178d3c77fd194e1410b7ce7e1df058
+  DownloadedAt: 2026-12-13 22:58:15.171225485 +0000 UTC
+
+Gitleaks:
+8.30.0
+
+kube-score:
+kube-score version: 1.20.0, commit: 81371e9f53b633bec69423fc298295bd71bd869a, built: 2025-04-28T16:54:40Z
+
+Checkov:
+3.4.6

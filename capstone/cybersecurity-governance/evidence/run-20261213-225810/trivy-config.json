@@ -1,0 +1,21 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.1"
+  },
+  "ReportID": "01a271a0-d5d0-7b12-85a4-dab91bf47a2b",
+  "CreatedAt": "2026-12-13T22:58:15.632726542Z",
+  "ArtifactName": "/home/abdirahman8848/inet4031-abdirahman8848/week-5",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": ".",
+      "Class": "config",
+      "Type": "terraform",
+      "MisconfSummary": {
+        "Successes": 53,
+        "Failures": 0
+      }
+    }
+  ]
+}
